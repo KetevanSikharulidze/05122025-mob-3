@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "577584278864",
+    "firebase_url": "https://mob-3-ef181-default-rtdb.firebaseio.com",
+    "project_id": "mob-3-ef181",
+    "storage_bucket": "mob-3-ef181.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577584278864:android:b32d0131164e314600d055",
+        "android_client_info": {
+          "package_name": "com.example.a05122025_mob_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZEbh4rRj6ObL5EtGmuwqCCYB-iFDgL5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
